@@ -1,2 +1,2 @@
-[[Building Profanity]]
-[[Code Overview]]
+* [[Building Profanity]]
+* [[Code Overview]]

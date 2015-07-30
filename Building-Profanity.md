@@ -89,3 +89,10 @@ To install this version on your system, i.e. to be able to run it from anywhere:
 `sudo make install`
 
 This step is not really necessary when doing development (i.e. you can always run the version just compiled in the project directory), unless you want to have your development version available to any users on your system.
+
+# Useful links
+
+* [GCC](https://gcc.gnu.org/)
+* [Make](http://www.gnu.org/software/make/)
+* [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html)
+* [Automake](http://www.gnu.org/software/automake/)

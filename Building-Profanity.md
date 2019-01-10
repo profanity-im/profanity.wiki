@@ -2,7 +2,7 @@
 
 ## Summary
 
-Profanity uses the Autotools for it's build system. The Autotools consist of [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html) and [Automake](http://www.gnu.org/software/automake/). This page doesn't go in any detail about the Autotools, but describes the commands needed to build Profanity, and brief descriptions of the various stages.
+Profanity uses the Autotools for it's build system. The Autotools consist of [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html) and [Automake](http://www.gnu.org/software/automake/). This page doesn't go in any detail about the Autotools, but describes the commands needed to build Profanity, and brief descriptions of the various stages. You will also need `autoconf-archive`.
 
 In summary, a complete clean build:
 

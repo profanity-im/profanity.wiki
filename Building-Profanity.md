@@ -1,5 +1,13 @@
 # Basic build workflow
 
+## Dependencies
+
+### openSUSE
+
+```
+zypper in glib2-devel gtk2-devel libcurl-devel libexpat-devel libgpgme-devel libmesode-devel libnotify-devel libotr-devel libuuid-devel ncurses-devel python3-devel readline-devel autoconf-archive
+```
+
 ## Summary
 
 Profanity uses the Autotools for it's build system. The Autotools consist of [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html) and [Automake](http://www.gnu.org/software/automake/). This page doesn't go in any detail about the Autotools, but describes the commands needed to build Profanity, and brief descriptions of the various stages. You will also need `autoconf-archive`.

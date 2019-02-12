@@ -102,6 +102,18 @@ To install this version on your system, i.e. to be able to run it from anywhere:
 
 This step is not really necessary when doing development (i.e. you can always run the version just compiled in the project directory), unless you want to have your development version available to any users on your system.
 
+# macos specifics
+
+```
+brew install  autoconf autoconf-archive automake libtool pkg-config glib gnutls gpgme libotr libstrophe openssl ossp-uuid readline terminal-notifier
+```
+
+`openssl` is keg-only, which means it is not symlinked into /usr/local therefore pkg-config will fail when detecting the library and the build will fail. In order to fix this we need to add the openssl path to PKG_CONFIG_PATH.
+
+```
+export PKG_CONFIG_PATH="/usr/local/opt/openssl/lib/pkgconfig:$PKG_CONFIG_PATH"
+```
+
 # Useful links
 
 * [GCC](https://gcc.gnu.org/)

@@ -12,7 +12,7 @@ libsignal-protocol-c and libgcrypt >= 1.7 are required for OMEMO.
 ### openSUSE
 
 ```
-zypper in glib2-devel gtk2-devel libcurl-devel libexpat-devel libgpgme-devel libmesode-devel libnotify-devel libotr-devel libuuid-devel ncurses-devel python3-devel readline-devel autoconf-archive libsignal-protocol-c-devel libgcrypt-devel
+zypper in automake autoconf glib2-devel gtk2-devel libcurl-devel libexpat-devel libgpgme-devel libmesode-devel libnotify-devel libotr-devel libuuid-devel ncurses-devel python3-devel readline-devel autoconf-archive libsignal-protocol-c-devel libgcrypt-devel
 ```
 
 ## Summary

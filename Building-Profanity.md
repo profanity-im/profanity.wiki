@@ -1,41 +1,3 @@
-# Basic build workflow
-
-## Dependencies
-
-### Debian
-```
-apt-get install libssl-dev libexpat1-dev libncursesw5-dev libglib2.0-dev libnotify-dev libcurl3-dev libxss-dev libotr5-dev libgpgme11-dev autoconf-archive expect-dev tcl-dev libtool python-dev libgtk2.0-dev automake autoconf libtool pkg-config
-```
-
-libsignal-protocol-c and libgcrypt >= 1.7 are required for OMEMO.
-
-### openSUSE
-
-```
-zypper in automake autoconf libtool glib2-devel gtk2-devel libcurl-devel libexpat-devel libgpgme-devel libmesode-devel libnotify-devel libotr-devel libuuid-devel ncurses-devel python3-devel readline-devel autoconf-archive libsignal-protocol-c-devel libgcrypt-devel
-```
-
-## Summary
-
-Profanity uses the Autotools for it's build system. The Autotools consist of [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html) and [Automake](http://www.gnu.org/software/automake/). This page doesn't go in any detail about the Autotools, but describes the commands needed to build Profanity, and brief descriptions of the various stages. You will also need `autoconf-archive`.
-
-In summary, a complete clean build:
-
-```
-./bootstrap.sh
-./configure
-make clean
-make
-```
-
-Once you've done this, if you are only changing some code:
-
-```
-make
-```
-
-The following sections describe each stage.
-
 ## Input files
 
 * `configure.ac` – Macro definitions to configure profanity for the target environment (autoconf)
@@ -104,22 +66,3 @@ To install this version on your system, i.e. to be able to run it from anywhere:
 `sudo make install`
 
 This step is not really necessary when doing development (i.e. you can always run the version just compiled in the project directory), unless you want to have your development version available to any users on your system.
-
-# macos specifics
-
-```
-brew install  autoconf autoconf-archive automake libtool pkg-config glib gnutls gpgme libotr libstrophe openssl ossp-uuid readline terminal-notifier
-```
-
-`openssl` is keg-only, which means it is not symlinked into /usr/local therefore pkg-config will fail when detecting the library and the build will fail. In order to fix this we need to add the openssl path to PKG_CONFIG_PATH.
-
-```
-export PKG_CONFIG_PATH="/usr/local/opt/openssl/lib/pkgconfig:$PKG_CONFIG_PATH"
-```
-
-# Useful links
-
-* [GCC](https://gcc.gnu.org/)
-* [Make](http://www.gnu.org/software/make/)
-* [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html)
-* [Automake](http://www.gnu.org/software/automake/)
